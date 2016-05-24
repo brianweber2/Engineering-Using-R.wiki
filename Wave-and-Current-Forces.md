@@ -29,3 +29,11 @@ This script takes in all the inputs listed below and performs an integration of 
 * _Fw_all_ = total force due to wave and current in metric tons; results in a vector of length depending on Uc_all
 * _Fwave_ = only wave force in metric tons
 
+## Visualizing the data for a large amount of cases
+
+A series of load cases were performed for different wind speeds, significant wave heights, peak wave periods, headings, barges and water depth. The script below breaks the data up using ggplot2 library to visualize the results.
+
+_The data read in for the results1.R script is labeled "Hedron and Arapaho Forces.csv"_
+
+### Plots generated from results1.R script
+
