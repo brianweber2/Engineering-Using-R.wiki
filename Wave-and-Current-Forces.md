@@ -37,3 +37,10 @@ _The data read in for the results1.R script is labeled "Hedron and Arapaho Force
 
 ### Plots generated from results1.R script
 
+![](https://github.com/brianweber2/Engineering-Using-R/blob/master/Wave%20and%20Current%20Force/Arapaho%20Environmental%20Forces%20(Water%20Depth%20%3D%2040ft).png)
+
+![](https://github.com/brianweber2/Engineering-Using-R/blob/master/Wave%20and%20Current%20Force/Arapaho%20Environmental%20Forces%20(Water%20Depth%20%3D%2080ft).png)
+
+![](https://github.com/brianweber2/Engineering-Using-R/blob/master/Wave%20and%20Current%20Force/Hedron%20Environmental%20Forces%20(Water%20Depth%20%3D%2040ft).png)
+
+![](https://github.com/brianweber2/Engineering-Using-R/blob/master/Wave%20and%20Current%20Force/Hedron%20Environmental%20Forces%20(Water%20Depth%20%3D%2080ft).png)
